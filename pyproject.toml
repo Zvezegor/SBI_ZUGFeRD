@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rechnung-zugferd"
+version = "0.2.0.dev0"
+description = "Schulbus-Rechnungen als ZUGFeRD (PDF/A-3 + XML EN 16931) aus Excel erzeugen"
+requires-python = ">=3.9"
+dependencies = ["pywin32; sys_platform == 'win32'", "factur-x", "pypdf"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
